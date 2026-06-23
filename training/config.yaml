@@ -1,0 +1,25 @@
+data:
+  root: data/mvtec_anomaly_detection
+  categories:
+  - bottle
+  - hazelnut
+  - metal_nut
+  image_size: 224
+  center_crop: 224
+feature_extractor:
+  backbone: resnet18
+  pretrained: true
+  layers_to_extract:
+  - layer2
+  pool_size: null
+patchcore:
+  coreset_sampling_ratio: 0.1
+  num_neighbors: 9
+  distance_metric: euclidean
+scoring:
+  method: max
+  top_k: 5
+  gaussian_blur_sigma: 4.0
+evaluation:
+  image_level_metric: auroc
+  pixel_level_metric: auroc

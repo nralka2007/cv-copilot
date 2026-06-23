@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# uv
+.uv/
+
+# Environment variables
+.env
+.env.*
+
+# MLflow
+mlflow.db
+mlruns/
+
+# Experiments output (large artifacts, not source)
+experiments/visualizations/
+experiments/experiment_log.json
+
+# Data (too large for git)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code — exclude personal memory, keep skills and settings for teammates
+.claude/memory/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
